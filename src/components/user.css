@@ -1,0 +1,9 @@
+.user-container{
+    background: #ba3737c6;display: flex;padding: 20px;
+    color: black;display: flex;justify-content: center;
+    align-items: center;flex-direction: column;gap: 1.5rem;
+
+}
+.user_image{
+    height: 50%;border-radius: 50%;
+}
